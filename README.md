@@ -20,14 +20,7 @@ The APB master is provided by the simulation testbench. This project does not in
 - `Reports/`: synthesis and timing reports
 - `Documentation/`: supplementary project documentation
 
-## Simulation
 
-In Vivado:
-1. Add the four files in `RTL/` as Design Sources.
-2. Add `Testbench/apb_soc_tb.sv` as a Simulation Source.
-3. Set the testbench module as the simulation top and run Behavioral Simulation.
-
-The project author reports that all testbench tests completed successfully. Re-run simulation after cloning to reproduce the result.
 
 ## Synthesis and timing
 
