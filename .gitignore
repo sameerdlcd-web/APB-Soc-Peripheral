@@ -1,0 +1,8 @@
+*.jou
+*.log
+*.str
+*.wdb
+*.dcp
+*.rpt.bak
+.Xil/
+vivado*.backup.*
