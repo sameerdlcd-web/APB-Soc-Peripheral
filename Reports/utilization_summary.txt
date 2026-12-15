@@ -1,0 +1,26 @@
+Vivado 2026.1
+Design: apb_soc_top
+Target: xc7vx485tffg1157-1
+Design state: Synthesized
+
+Slice LUTs: 197 (0.06%)
+Slice registers: 113 (0.02%)
+Block RAM tiles: 0
+DSPs: 0
+Bonded IOB: 120 (20.00%)
+BUFGCTRL: 1 (3.13%)
+
+Primitive counts:
+FDCE 113
+IBUF 77
+OBUF 43
+LUT4 60
+LUT5 50
+LUT6 40
+LUT1 32
+LUT3 14
+LUT2 13
+CARRY4 8
+BUFG 1
+
+This is a concise transcription of the uploaded Vivado utilization report. Refer to the original report for full tables and warnings.
